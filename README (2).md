@@ -47,9 +47,24 @@ It lets you explore revenue, orders and customers over time, by country, by prod
 - Best-selling product: **[fill in]**
 - Top customers account for **[fill in]** of revenue.
 
+## Repository structure
+
+```
+├── README.md
+├── requirements.txt        Python dependencies
+├── screenshots/            Dashboard previews used in this README
+├── dashboard/              Power BI file (DashBoard.pbix)
+├── data/                   Raw and cleaned data
+├── notebooks/              Data cleaning and exploration
+├── conception demo/        Design / conception of the project
+├── report/                 Written project report
+└── docs/                   Additional documentation
+```
+
 ## Tools
 
 - **Power BI Desktop**: report design, measures (DAX) and slicers
+- **Python** (see `requirements.txt`): data cleaning and exploration in notebooks
 - **Dataset:** [Online Retail dataset](https://archive.ics.uci.edu/dataset/352/online+retail) (UCI Machine Learning Repository)
 
 ## Data preparation
@@ -61,6 +76,8 @@ It lets you explore revenue, orders and customers over time, by country, by prod
 - Created a `Revenue` column (`Quantity × UnitPrice`) and a `Month` column
 - Final cleaned table: `cleanData`
 
+The full process is in the [`notebooks/`](notebooks/) folder.
+
 ## Measures
 
 | Measure | Description |
@@ -70,22 +87,19 @@ It lets you explore revenue, orders and customers over time, by country, by prod
 | Customers | Number of distinct customers |
 | Average Order Value | Total Revenue ÷ Orders |
 
-## How to open it
+## How to open the dashboard
 
-1. Download `DashBoard.pbix`
+1. Download the `.pbix` file from the [`dashboard/`](dashboard/) folder
 2. Open it with [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows only)
 
-## Repository structure
+## How to reproduce the analysis
 
-```
-├── README.md
-├── DashBoard.pbix
-├── screenshots/
-│   ├── overview.png
-│   └── details.png
-└── design/
-    └── conception.png
-```
+1. Download the dataset from the [UCI repository](https://archive.ics.uci.edu/dataset/352/online+retail) and place it in the `data/` folder (the raw zip is not stored in this repo because of its size)
+2. Install the dependencies:
+   ```
+   pip install -r requirements.txt
+   ```
+3. Run the notebooks in `notebooks/` in order
 
 ## Author
 
