@@ -69,12 +69,17 @@ It lets you explore revenue, orders and customers over time, by country, by prod
 
 ## Data preparation
 
-> Describe your cleaning steps here, for example:
+The raw Online Retail dataset (about 540K transactions) was cleaned before analysis:
 
-- Removed rows with missing `CustomerID`
-- Removed cancelled invoices and negative quantities
-- Created a `Revenue` column (`Quantity × UnitPrice`) and a `Month` column
-- Final cleaned table: `cleanData`
+1. **Removed rows with a missing `CustomerID`**, since they can't be linked to a customer
+2. **Removed cancelled invoices** (invoice numbers starting with "C")
+3. **Removed invalid rows** with a quantity or unit price of 0 or less
+4. **Removed duplicate rows**
+5. **Fixed data types**, for example converting `InvoiceDate` to a date/time
+6. **Created new columns**:
+   - `Revenue` = `Quantity × UnitPrice`
+   - `Month` (format `YYYY-MM`) for the monthly charts
+7. **Saved the result as `cleanData`**, the table used by the dashboard
 
 The full process is in the [`notebooks/`](notebooks/) folder.
 
