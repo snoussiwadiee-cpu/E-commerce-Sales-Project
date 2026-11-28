@@ -103,5 +103,7 @@ The full process is in the [`notebooks/`](notebooks/) folder.
 
 ## Author
 
-**[Your name]**, first-year Computer Science student
-[GitHub](https://github.com/your-username)
+snoussi wadie, second year Computer Science student
+[GitHub](https://github.com/snoussiwadiee-cpu)
+nahdi hamza, second year Computer Science student
+[GitHub](https://github.com/Hamza-hq17)
