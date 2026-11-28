@@ -40,12 +40,12 @@ It lets you explore revenue, orders and customers over time, by country, by prod
 
 ## Insights
 
-> Fill these in with what you found in the data.
+
 
 - Revenue peaks in **November 2011**, which fits the pre-Christmas rush for a gift retailer.
-- Top country: **[fill in]**
-- Best-selling product: **[fill in]**
-- Top customers account for **[fill in]** of revenue.
+- Top country: united kingdom
+- Best-selling product: RABBIT NIGHT LIGHT
+- Top customers account for 17450 of revenue.
 
 ## Repository structure
 
@@ -103,5 +103,8 @@ The full process is in the [`notebooks/`](notebooks/) folder.
 
 ## Author
 
-**[Your name]**, first-year Computer Science student
-[GitHub](https://github.com/your-username)
+snoussi wadie, second year Computer Science student
+[GitHub](https://github.com/snoussiwadiee-cpu)
+
+nahdi hamza, second year Computer Science student
+[GitHub](https://github.com/Hamza-hq17)
