@@ -1,6 +1,6 @@
 # 📊 E-commerce Sales Dashboard
 
-An interactive Power BI dashboard analysing the sales of a UK-based online gift retailer (Online Retail dataset, December 2010 – December 2011).
+An interactive Power BI dashboard analysing the sales of an online gift retailer (Online Retail dataset, December 2010 – December 2011).
 
 It lets you explore revenue, orders and customers over time, by country, by product and by customer.
 
@@ -28,8 +28,8 @@ It lets you explore revenue, orders and customers over time, by country, by prod
 - Monthly revenue column chart, in chronological order
 
 **Details page**
-- Revenue by month (area chart)
-- Revenue by country (filled map)
+- Revenue by month
+- Revenue by country
 - Top 10 products by revenue
 - Top 10 customers by revenue
 
@@ -42,10 +42,10 @@ It lets you explore revenue, orders and customers over time, by country, by prod
 
 
 
-- Revenue peaks in **November 2011**, which fits the pre-Christmas rush for a gift retailer.
-- Top country: united kingdom
-- Best-selling product: RABBIT NIGHT LIGHT
-- Top customers account for 17450 of revenue.
+- Revenue peaks in **November 2011**, which fits the pre-Christmas rush for a gift retailer:
+   - Top country: **UK**.
+   - Best-selling product: **RABBIT NIGHT LIGHT**.
+   - Top 10 customers account for **15.67%** of **Total Revenue**.
 
 ## Repository structure
 
